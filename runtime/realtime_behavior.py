@@ -104,6 +104,15 @@ def save_alert_clip(source, clip_path, track_id, buffer):
 def display_alert(source, track_id, risk_score):
     # Implement logic to display video with alert overlay
     pass
+    af.close()
+
+def save_alert_clip(source, clip_path, track_id, buffer):
+    # Implement logic to save a short video clip for the alert
+    pass
+
+def display_alert(source, track_id, risk_score):
+    # Implement logic to display video with alert overlay
+    pass
 
 if __name__ == "__main__":
     main()
