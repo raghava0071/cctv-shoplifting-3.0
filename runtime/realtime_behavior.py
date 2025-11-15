@@ -14,9 +14,6 @@ def main():
     ap.add_argument("--save-alert-clips", action="store_true", help="Save alert clips when risk score exceeds threshold")
     ap.add_argument("--alerts-csv", type=str, default="output/alerts.csv", help="Path to save alerts CSV")
     ap.add_argument("--display", action="store_true", help="Display video with alerts")
-    ap.add_argument("--save-alert-clips", action="store_true", help="Save alert clips when risk score exceeds threshold")
-    ap.add_argument("--alerts-csv", type=str, default="output/alerts.csv", help="Path to save alerts CSV")
-    ap.add_argument("--display", action="store_true", help="Display video with alerts")
     ap.add_argument("--maxlen", type=int, default=160)
     ap.add_argument("--imgsz", type=int, default=640)
     ap.add_argument("--conf", type=float, default=0.25)
@@ -97,13 +94,6 @@ def main():
     f.close()
     af.close()
 
-def save_alert_clip(source, clip_path, track_id, buffer):
-    # Implement logic to save a short video clip for the alert
-    pass
-
-def display_alert(source, track_id, risk_score):
-    # Implement logic to display video with alert overlay
-    pass
 
 def save_alert_clip(source, clip_path, track_id, buffer):
     # Implement logic to save a short video clip for the alert
