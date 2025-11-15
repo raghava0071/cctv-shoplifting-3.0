@@ -82,6 +82,15 @@ def main():
                 if args.display:
                     display_alert(args.source, tid, prob)
 
+            if fired:
+                aw.writerow([ts, tid, f"{prob:.4f}", args.source])
+                af.flush()
+                if args.save_alert_clips:
+                    clip_path = f"output/alert_clip_{tid}_{int(ts)}.mp4"
+                    save_alert_clip(args.source, clip_path, tid, buffers[tid])
+                if args.display:
+                    display_alert(args.source, tid, prob)
+
             w.writerow([ts, tid, f"{prob:.4f}", fired, len(buffers[tid]), ""])
             f.flush()
 
