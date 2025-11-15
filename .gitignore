@@ -28,3 +28,4 @@ results/
 
 # OS
 .DS_Store
+.aider*
